@@ -6,8 +6,6 @@
 
 [RoastUI](https://roastui.design) is an innovative tool that offers AI-driven analysis for UI/UX designs. It's crafted to provide comprehensive insights, allowing you to refine your designs and quickly produce enhanced layouts.
 
-The full project has been built in public on YouTube, you can watch the full video tutorial from [here](https://youtu.be/3r9mNlZNtRc) (~10hrs 😬).
-
 ## Features
 
 - Completely built with Next.js
@@ -27,7 +25,7 @@ The project runs on Next.js with ai-sdk from Vercel and it is deployed on fly.io
 First, you need to clone the repository to your local machine, you can use the following command
 
 ```bash
-$ git clone https://github.com/ipenywis/roastui.git
+$ git clone https://github.com/JohnAi-star/roast-ui.git
 ```
 
 This will clone the project to the `roastui` folder.
